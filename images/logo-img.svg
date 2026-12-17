@@ -1,9 +1,9 @@
-<svg width="180" height="72" viewBox="0 0 180 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apex Events logo">
+<svg width="210" height="72" viewBox="0 0 210 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Klyvora Events logo">
   <!-- Geometric emblem -->
   <path d="M26 8L46 44H6L26 8Z" fill="#499B94"/>
   <path d="M26 18L37 44H15L26 18Z" fill="#F2C76E"/>
   <circle cx="26" cy="8" r="4" fill="#EB7186"/>
   <!-- Wordmark -->
-  <text x="58" y="34" fill="#FFFFFF" font-family="IBM Plex Sans, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="2">APEX</text>
+  <text x="58" y="34" fill="#FFFFFF" font-family="IBM Plex Sans, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="2">KLYVORA</text>
   <text x="59" y="54" fill="#F2C76E" font-family="Quicksand, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="5">EVENTS</text>
 </svg>
