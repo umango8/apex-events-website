@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Apex Events</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./js/custom.js" defer></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar-section">
+        <div class="container">
+            <div class="nav-main">
+                <a href="./index.html" class="logo">
+                    <img src="./images/logo-img.svg" alt="Apex Events">
+                </a>
+                <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="nav-links">
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About us</a></li>
+                        <li><a href="./service.html">Services</a></li>
+                        <li><a href="./about.html#vision">Our Vision</a></li>
+                    </ul>
+                    <div class="btn">
+                        <a href="./contact.html" class="active">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-main">
+                <div class="contact-us-content">
+                    <div class="contact-desc">
+                        <h2 class="title-h2">Contact <span>Us Today</span></h2>
+                        <p>Have a question or ready to plan your next family celebration or community festival? Reach
+                            out to our team and we’ll be happy to help.</p>
+                    </div>
+                    <div class="contact-details">
+                        <div class="details card-1">
+                            <div class="details-img img-circle-1">
+                                <img src="./images/contact location.svg" alt="Address">
+                            </div>
+                            <div class="details-content">
+                                <h3 class="title-h3">Address</h3>
+                                <p>123 Celebration Avenue, Suite 200, Metro City</p>
+                            </div>
+                        </div>
+                        <div class="details card-2">
+                            <div class="details-img img-circle-2">
+                                <img src="./images/contact-phone.svg" alt="Phone Number">
+                            </div>
+                            <div class="details-content">
+                                <h3 class="title-h3">Phone Number</h3>
+                                <a href="tel:+15552345678">+1 (555) 234-5678</a>
+                            </div>
+                        </div>
+                        <div class="details card-3">
+                            <div class="details-img img-circle-3">
+                                <img src="./images/contact-mail.svg" alt="Email">
+                            </div>
+                            <div class="details-content">
+                                <h3 class="title-h3">E-Mail</h3>
+                                <a href="mailto:hello@apexevents.com">hello@apexevents.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-information">
+                    <div class="map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a23e28c1191%3A0x49f75d3281df052a!2s150%20Park%20Row%2C%20New%20York%2C%20NY%2010007!5e0!3m2!1sen!2sus!4v1644262070010!5m2!1sen!2sus"
+                            title="Apex Events Location Map" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm" action="#" method="post">
+                            <div class="name">
+                                <div class="form-col">
+                                    <label for="firstName">First Name</label>
+                                    <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                                </div>
+                                <div class="form-col">
+                                    <label for="lastName">Last Name</label>
+                                    <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                                </div>
+                            </div>
+                            <div class="form-col">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                            <div class="form-col">
+                                <label for="email">E-Mail</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+                            <div class="message form-col">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Tell us about your event..." required></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="btn">Send Message</button>
+                            </div>
+                            <p class="form-status" id="formStatus" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-main-content contact-us-footer">
+                    <div class="footer-desc">
+                        <a href="./index.html" class="logo">
+                            <img src="./images/logo-img.svg" alt="Apex Events">
+                        </a>
+                        <p>Creating unforgettable celebrations, family festivals, and bespoke community experiences
+                            tailored to every occasion.</p>
+                        <ul class="social-links">
+                            <li><a href="#" aria-label="Facebook"><img src="./images/facebook logo.svg" alt="Facebook"></a></li>
+                            <li><a href="#" aria-label="Instagram"><img src="./images/insta logo.svg" alt="Instagram"></a></li>
+                            <li><a href="#" aria-label="LinkedIn"><img src="./images/linkdinlogo.svg" alt="LinkedIn"></a></li>
+                            <li><a href="#" aria-label="Twitter"><img src="./images/twitter logo.svg" alt="Twitter"></a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <ul class="links-content">
+                            <li class="links-title">
+                                <h3 class="title-h3">Quick Links</h3>
+                                <ul class="links">
+                                    <li><a href="./index.html">Home</a></li>
+                                    <li><a href="./about.html">About Us</a></li>
+                                    <li><a href="./service.html">Services</a></li>
+                                    <li><a href="./contact.html">Contact Us</a></li>
+                                    <li><a href="#">Terms &amp; Conditions</a></li>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                </ul>
+                            </li>
+                            <li class="links-title">
+                                <h3 class="title-h3">Contact Info</h3>
+                                <ul class="contact-links">
+                                    <li>
+                                        <div class="contact-img">
+                                            <img src="./images/location img.svg" alt="Location">
+                                        </div>
+                                        <p>123 Celebration Avenue, Suite 200, Metro City, 10001</p>
+                                    </li>
+                                    <li>
+                                        <div class="contact-img">
+                                            <img src="./images/phone img.svg" alt="Phone">
+                                        </div>
+                                        <a href="tel:+15552345678">+1 (555) 234-5678</a>
+                                    </li>
+                                    <li>
+                                        <div class="contact-img">
+                                            <img src="./images/maiil img.svg" alt="Email">
+                                        </div>
+                                        <a href="mailto:hello@apexevents.com">hello@apexevents.com</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-desc-content">
+                    <div class="footer-content">
+                        <h3 class="title-h3">Copyright &copy; 2026 Apex Events. All Rights Reserved.</h3>
+                        <p>Crafted for memorable family adventures, themed festivals, and community celebrations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
